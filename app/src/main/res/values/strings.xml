@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Terminal Mesh</string>
+    <string name="cd_open_menu">Open navigation drawer</string>
+    <string name="cd_toggle_tts">Toggle screen reader speech synthesis</string>
+    <string name="cd_toggle_privacy">Toggle privacy shield overlay</string>
+    <string name="cd_open_bus">Open universal joiner command bus</string>
+    <string name="cd_open_inverse">Open operand inverse function engine</string>
+    <string name="cd_open_federation">Open CRYPTIC federation console</string>
+    <string name="cd_open_screen_reader">Open screen reader overlay and recommendations</string>
+    <string name="cd_open_settings">Open accessibility and workstation settings</string>
+    <string name="cd_voice_mic">Toggle speech-to-CLI voice recognition</string>
+    <string name="cd_vision_scan">Open vision capture scanner</string>
+    <string name="cd_macro_vfs">Open macros and virtual file system</string>
+    <string name="cd_play_pause_solvent">Play or pause Rubik solvent rotation</string>
+    <string name="cd_inverse_prime">Run inverse prime hash solver</string>
+    <string name="cd_close_modal">Close dialog</string>
+    <string name="cd_toggle_camera">Enable or switch facial mocap camera</string>
+    <string name="cd_clear_trace">Clear handwriting and sign motion trace</string>
+    <string name="cd_toggle_display_exception">Toggle sign reference display exception mode</string>
+</resources>
